@@ -7,10 +7,6 @@ local SPACE = 32
 
 rq.log("Space → Standby when equipped+usable; else Cancel")
 
-if not rq.battle.install() then
-  error("space-standby: rq.battle.install failed (see logs/rqmod.log)")
-end
-
 rq.battle.on_select_key(function(ctx)
   if ctx.key ~= SPACE then
     return nil

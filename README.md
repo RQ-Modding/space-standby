@@ -33,13 +33,12 @@ Other mods that claim keys in skill select: each runs in load order until one pi
 
 ## Install
 
-Needs [RQ MOD](https://github.com/RQ-Modding/RQ-Mod) with loader **1.15.0** or newer. Extract the
+Needs [RQ MOD](https://github.com/RQ-Modding/RQ-Mod) with loader **2.35.0** or newer. Extract the
 release zip into the game's `mods` folder, so that you have `mods/space-standby/mod.json`.
 
 ## How it works
 
 ```lua
-rq.battle.install()
 rq.battle.on_select_key(function(ctx)
   if ctx.key ~= 32 then return nil end  -- Space
   local a = rq.battle.actor()
